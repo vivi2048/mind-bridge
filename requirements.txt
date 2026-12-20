@@ -1,0 +1,32 @@
+# Web 框架
+fastapi
+uvicorn[standard]
+
+# LLM / AI 框架
+langchain-core
+langchain-openai
+langchain-chroma
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langgraph
+sentence-transformers
+
+# 数据库
+sqlalchemy[asyncio]
+aiomysql
+
+# Redis
+redis
+
+# 测试脚本依赖
+pymysql
+httpx
+
+# 配置
+pydantic
+pydantic-settings
+python-dotenv
+
+# 文档加载(知识库导入用)
+dashscope
